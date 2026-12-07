@@ -1,0 +1,298 @@
+*{
+  margin: 0px;
+  padding: 0px;
+}
+.Container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.main{
+  display: flex;
+  width: 100%;
+  justify-content: space-evenly;
+  
+}
+.Select{
+  background-color: pink;
+}
+.OP1{
+  background-color:bisque;
+}
+.OP2{
+  background-color: aquamarine;
+}
+.OP3{
+  background-color: azure;
+}
+.TodoCard{
+  border: 2px solid;
+  width: 300px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.Btn{
+  display: flex;
+  justify-content: end;
+  gap: 20px;
+}
+.Todo-Con{
+  display: flex;
+  flex-direction: row;
+  gap: 29px;
+  padding: 38px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.TodoCard{
+  border-radius: 9px;
+  box-shadow: 0px 3px 10px rgba(0,0,0,0.9); 
+}
+.todo-name {
+  font-size: 20px;
+  color: #962525;
+  margin-bottom: 10px;
+}
+.todo-description{
+  font-size: 20px;
+  color: #962525;
+  margin-bottom: 10px;
+}
+.status-section{
+  font-size: 20px;
+  color: #962525;
+}
+.Btn {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+.edit-btn {
+  background-color: black;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+}
+.delete-btn {
+  background-color: red;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+}
+.status-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+.status-select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: white;
+}
+.edit-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.edit-title {
+  font-size: 18px;
+  color: #333;
+}
+.edit-description {
+  font-size: 15px;
+  color: gray;
+}
+.edit-input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 1px;
+  outline: none;
+}
+.update-btn {
+  background-color: green;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.edit-btn:hover {
+  background-color: darkblue;
+}
+.delete-btn:hover {
+  background-color: purple;
+}
+@media (max-width: 600px) {
+  .Todo-Con {
+    grid-template-columns: 1fr;
+  }
+
+  .TodoCard {
+    width: 100%;
+  }
+}
+.header {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.header input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.header button {
+  padding: 12px 20px;
+  background-color: blue;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+  }
+
+  .header input,
+  .header button {
+    width: 100%;
+  }
+}
+.header input:focus {
+  outline: none;
+  border: 2px solid blue;
+}
+.header button:hover {
+  background-color: darkblue;
+}
+.header button {
+  transition: 0.3s;
+}
+
+.Container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 30px auto;
+}
+
+.Container > h1 {
+  text-align: center;
+  font-size: 36px;
+  color: #1e293b;
+  margin-bottom: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.header input {
+  width: 280px;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.header input:focus {
+  outline: none;
+  border: 2px solid blue;
+}
+
+.header button {
+  padding: 15px 25px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.header button:hover {
+  background-color: #1d4ed8;
+}
+
+.main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.top h2 {
+  font-size: 28px;
+  color: #2657a5;
+}
+
+.filter {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+}
+
+.Select {
+  padding: 8px;
+  border: 1px solid #dd2525;
+  border-radius: 6px;
+  background-color: white;
+  font-size: 15px;
+}
+.empty-message {
+  text-align: center;
+  font-size: 28px;
+  color: #1a5fbf;
+  margin-top: 40px;
+}
+@media (max-width: 600px) {
+  .Container {
+    width: 95%;
+  }
+
+  .Container > h1 {
+    font-size: 28px;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .header input,
+  .header button {
+    width: 100%;
+  }
+
+  .main {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .top h2 {
+    font-size: 24px;
+  }
+
+  .empty-message {
+    font-size: 22px;
+  }
+}
